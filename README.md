@@ -17,15 +17,13 @@
 
 At [Softy Lines](https://softylines.com/), I build video conferencing software, from the React interface to recording and AI features. We load-tested our WebRTC and LiveKit platform with **20,000+ participants in one meeting**.
 
-## A city built from code
+## Things I’ve built
 
-<img src="./assets/reqlog.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;I built **[reqlog](https://github.com/FirasLatrech/reqlog)** to inspect and replay HTTP requests across **45+ NestJS microservices**. My team uses it daily.
+<img src="./assets/reqlog.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;**[reqlog](https://github.com/FirasLatrech/reqlog)** &nbsp; `TypeScript` `Go`\
+My team uses this dashboard daily to inspect and replay HTTP requests across **45+ NestJS microservices**.
 
-<img src="./assets/codecity.png" width="22" height="22" align="absmiddle" alt=""> &nbsp;I used Three.js to build **[CodeCity](https://github.com/FirasLatrech/codecity)**, which turns GitHub repositories into cities you can drive through. Each of the 118 buildings below represents a file in reqlog. Frequent edits light up the windows.
-
-[![Drive through the reqlog repository in CodeCity](./assets/drive.svg)](https://codecity-3d.vercel.app/reqlog)
-
-## More things I’ve built
+<img src="./assets/codecity.png" width="22" height="22" align="absmiddle" alt=""> &nbsp;**[CodeCity](https://github.com/FirasLatrech/codecity)** &nbsp; `Three.js` `WebGL`\
+Turn a GitHub repository into a city you can drive through. [Explore reqlog in 3D](https://codecity-3d.vercel.app/reqlog).
 
 <img src="./assets/firchart.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;**[Firchart](https://github.com/FirasLatrech/firakit/tree/main/packages/firchart)** &nbsp; `TypeScript` `SVG` `MCP`\
 Turn JSON into a chart. Explore [24 chart types](https://firchart.vercel.app/) or generate one with [Firakit MCP](https://github.com/FirasLatrech/firakit/tree/main/packages/mcp).
