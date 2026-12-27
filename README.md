@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://firaslatrach.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-night.svg">
-      <img src="./assets/header-day.svg" width="100%" alt="Firas Latrach — Full Stack &amp; AI Developer">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/sky-night.svg">
+      <img src="./assets/sky-day.svg" width="100%" alt="Firas Latrach — Full Stack &amp; AI Developer">
     </picture>
   </a>
 </p>
